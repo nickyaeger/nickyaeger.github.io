@@ -255,8 +255,8 @@ nav {
 }
 
 /* --- Course Reviews --- */
-.semester-block { margin-bottom: 3rem; }
-.semester-title { 
+.subject-block { margin-bottom: 3rem; }
+.subject-title { 
     border-bottom: 2px solid var(--accent-secondary); 
     padding-bottom: 0.5rem; 
     margin-bottom: 1rem;
@@ -387,7 +387,7 @@ footer {
         height: 500px !important;
     }
 
-    .semester-block {
+    .subject-block {
         margin-bottom: 2rem;
     }
 
@@ -545,11 +545,11 @@ footer {
         height: 400px !important;
     }
 
-    .semester-block {
+    .subject-block {
         margin-bottom: 1.5rem;
     }
 
-    .semester-title {
+    .subject-title {
         font-size: 1.05rem;
         padding-bottom: 0.4rem;
     }
