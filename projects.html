@@ -84,6 +84,20 @@
     </article>
 
     <article class="card">
+        <img src="assets/gaussian_slam.png" alt="Benchmark chart showing a 3.45× speedup over the original SplaTAM" class="card-image" style="object-fit: contain; background: white">
+        <h3>GPU-Accelerated Gaussian Splatting SLAM</h3>
+        <p>
+            Co-developed a faster version of SplaTAM, which tracks an RGB-D camera
+            while building a 3D Gaussian map. Implemented the CUDA backward kernel
+            and fused camera pose gradients. Our version ran 3.45× faster on Replica
+            room0 with a 0.13 dB drop in PSNR.
+        </p>
+        <div class="tech-stack">CUDA, C++, PyTorch, Nsight Systems, 3D Vision</div>
+        <br>
+        <a href="https://oliveryun11.github.io/15418-gaussian-slam/">View Project &rarr;</a>
+    </article>
+
+    <article class="card">
         <img src="assets/branch_predictor.png" alt="Advanced Branch Prediction" class="card-image">
         <h3>Advanced Branch Prediction</h3>
         <p>
